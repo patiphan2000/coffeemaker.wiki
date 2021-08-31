@@ -51,4 +51,4 @@ This document explains the various activities performed as part of the Testing o
 
 ---
 ### Conclusion
-work is done!!
+As the Exit criteria were not met, all the bug need to be resolve and all the defects need to be closed.
