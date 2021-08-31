@@ -15,11 +15,11 @@
 | 13 | testAddPositiveMilk | Adding a positive amount of milk to the inventory | pass |
 | 14 | testAddDecimalMilk | Adding a decimal amount of milk to the inventory | pass |
 | 15 | testAddDecimalMilk | Adding a negative amount of milk to the inventory | pass |
-| 16 | testAddInvalidMilk| Adding a invalid amount of milkto the inventory | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
+| 16 | testAddInvalidMilk| Adding a invalid amount of milk to the inventory | pass |
+| 17 | testAddPositiveSugar | Adding a positive amount of sugar to the inventory | failed |
+| 18 | testAddDecimalSugar | Adding a decimal amount of sugar to the inventory | pass |
+| 19 | testAddDecimalSugar | Adding a negative amount of sugar to the inventory | failed |
+| 20 | testAddInvalidSugar| Adding a invalid amount of sugar to the inventory | pass |
 | 2 | o | o | pass |
 | 2 | o | o | pass |
 | 2 | o | o | pass |
