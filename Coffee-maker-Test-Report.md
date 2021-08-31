@@ -13,7 +13,7 @@ This document explains the various activities performed as part of the Testing o
     - Add Inventory
     - Check Inventory
     - Purchase Beverage
-- **Items not tested**: Module Testing and System Testing
+- **Items not tested**: User interface such as machine status and hardware related part
 
 ---
 ### Metrics
