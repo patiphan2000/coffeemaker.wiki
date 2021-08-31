@@ -4,10 +4,10 @@
 | 2 | testFourRecipe | Only three recipes may be added to the CoffeeMaker<br/>and will not allow to add the 4th recipe | failed |
 | 3 | testDecimalPriceRecipe | Recipe price must be handled as an integer<br/>therefore decimal price will not allow | pass |
 | 4 | testDeleteRecipe | When recipe has been remove it will not existed in the RecipeBook<br/>and return the name of that recipe | pass |
-| 5 | testDeleteGhostRecipe | When trying to delete non-existed recipe it will return empty string | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
+| 5 | testDeleteGhostRecipe | When delete non-existent recipe it will return empty string | pass |
+| 6 | testEditRecipe | When edited the recipe and make coffee, the price will be change | pass |
+| 7 | testEditGhostRecipe | When edited the non-existent recipe<br/>the recipe in the RecipeBook will still be empty | pass |
+| 8 | testEditRecipeName | When edited the recipe, the name of that recipe will be unchanged | failed |
 | 2 | o | o | pass |
 | 2 | o | o | pass |
 | 2 | o | o | pass |
