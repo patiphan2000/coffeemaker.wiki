@@ -8,14 +8,14 @@
 | 6 | testEditRecipe | When edited the recipe and make coffee, the price will be change | pass |
 | 7 | testEditGhostRecipe | When edited the non-existent recipe<br/>the recipe in the RecipeBook will still be empty | pass |
 | 8 | testEditRecipeName | When edited the recipe, the name of that recipe will be unchanged | failed |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
+| 9 | testAddPositiveCoffee | Adding a positive amount of coffee to the inventory | pass |
+| 10 | testAddDecimalCoffee | Adding a decimal amount of coffee to the inventory | pass |
+| 11 | testAddDecimalCoffee | Adding a negative amount of coffee to the inventory | pass |
+| 12 | testAddInvalidCoffee| Adding a invalid amount of coffee to the inventory | pass |
+| 13 | testAddPositiveMilk | Adding a positive amount of milk to the inventory | pass |
+| 14 | testAddDecimalMilk | Adding a decimal amount of milk to the inventory | pass |
+| 15 | testAddDecimalMilk | Adding a negative amount of milk to the inventory | pass |
+| 16 | testAddInvalidMilk| Adding a invalid amount of milkto the inventory | pass |
 | 2 | o | o | pass |
 | 2 | o | o | pass |
 | 2 | o | o | pass |
