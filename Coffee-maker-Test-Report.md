@@ -22,7 +22,8 @@ This document explains the various activities performed as part of the Testing o
    | No. of Test Cases       | Pass           | Failed  |
    | ------------- |:-------------:| -----:|
    | 33 | 27 | 6 |
-*you can checkout all the test at [test cases list(not finish yet, don't click!!)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)*
+
+*you can checkout all the test at [[test cases list|Test cases]]*
 
 - Requirement Traceability Matrix
 
