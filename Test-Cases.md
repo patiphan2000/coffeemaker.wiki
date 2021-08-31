@@ -27,7 +27,7 @@
 | 25 | testAddAirInventory | Adding nothing to the inventory | pass |
 | 26 | testCheckInitialInventory | Check the initial value of the inventory | pass |
 | 27 | testCheckAddInventory | Check the inventory after add inventory | failed |
-| 28 | testCheckInventoryAfterMakeCoffee | Check the inventory after make a coffee | pass |
+| 28 | testCheckInventoryAfterMakeCoffee | Check the inventory after make a coffee | failed |
 | 29 | testMakeCoffee | Making a coffee with recipe and enough money | pass |
 | 30 | testMakeCoffeeWithNoRecipe | Making a coffee with no recipe | pass |
 | 31 | testDecimalMoney | Making a coffee with recipe and decimal amount of money | pass |
