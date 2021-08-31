@@ -29,7 +29,7 @@
 | 27 | testCheckAddInventory | Check the inventory after add inventory | failed |
 | 28 | testCheckInventoryAfterMakeCoffee | Check the inventory after make a coffee | pass |
 | 29 | testMakeCoffee | Making a coffee with recipe and enough money | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
+| 30 | testMakeCoffeeWithNoRecipe | Making a coffee with no recipe | pass |
+| 31 | testDecimalMoney | Making a coffee with recipe and decimal amount of money | pass |
+| 32 | testNotEnoughMoney | Making a coffee with recipe not enough money | pass |
+| 33 | testOutOfInventoryCoffee | Making coffee when inventory is not enough to make | pass |
