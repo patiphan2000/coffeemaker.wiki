@@ -4,13 +4,13 @@ This document explains the various activities performed as part of the Testing o
 ### Application Overview
    ***Coffee maker*** is an application that simulates the coffee maker machine. The coffee maker can make a coffee based on the *recipe*, each recipe has a different name, prices and proportion of ingredients. Users can make a coffee by choosing one of the existing recipes and given an amount of money then get the change when the coffee maker successfully makes a coffee.
 
-
+---
 ### Testing Scope
 - In Scope
 - Out of Scope
 - Items not tested
 
-
+---
 ### Metrics
 - No. of test cases passed/failed
 
@@ -33,14 +33,14 @@ This document explains the various activities performed as part of the Testing o
    | 8 | Inventory may only be removed from the CoffeeMaker <br/>by purchasing a beverage | 28 |
    | 9 | Check Inventory to display units of each item in the inventory | 26-28 |
    
-
+---
 ### Recommendations
 work
 
-
+---
 ### Exit Criteria
 stop testing - **Y E S**
 
-
+---
 ### Conclusion
 work is done!!
