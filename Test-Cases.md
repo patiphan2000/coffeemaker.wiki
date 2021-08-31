@@ -24,11 +24,11 @@
 | 22 | testAddDecimalChocolate | Adding a decimal amount of chocolate to the inventory | pass |
 | 23 | testAddDecimalChocolate | Adding a negative amount of chocolate to the inventory | pass |
 | 24 | testAddInvalidChocolate | Adding a invalid amount of chocolate to the inventory | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
+| 25 | testAddAirInventory | Adding nothing to the inventory | pass |
+| 26 | testCheckInitialInventory | Check the initial value of the inventory | pass |
+| 27 | testCheckAddInventory | Check the inventory after add inventory | failed |
+| 28 | testCheckInventoryAfterMakeCoffee | Check the inventory after make a coffee | pass |
+| 29 | testMakeCoffee | Making a coffee with recipe and enough money | pass |
 | 2 | o | o | pass |
 | 2 | o | o | pass |
 | 2 | o | o | pass |
