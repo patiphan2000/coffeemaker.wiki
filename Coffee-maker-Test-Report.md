@@ -12,8 +12,22 @@ This document explains the various activities performed as part of the Testing o
 
 
 ### Metrics
-Metrics of this test you can checkout all the test at [test cases list(not finish yet, don't click!!)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+- No. of test cases passed/failed
 
+   | No. of Test Cases       | Pass           | Failed  |
+   | ------------- |:-------------:| -----:|
+   | 27   | 21 | 6 |
+*you can checkout all the test at [test cases list(not finish yet, don't click!!)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)*
+
+- Requirement Traceability Matrix
+
+   | Requirement ID | Requirement description | Test Cases |
+   | :------------: |:-------------:|:-----:|
+   | 1 | Recipe name must be unique | 1 |
+   | 2 | Only three recipes may be added to the CoffeeMaker | 2 |
+   | 3 | Price must be handled as an integer | 3 |
+   | 4 | A recipe may be deleted from the CoffeeMaker only if it exists | 4, 5 |
+   | 5 | A recipe may be edited in the CoffeeMaker if it exists | 6, 7 |
 
 ### Recommendations
 work
