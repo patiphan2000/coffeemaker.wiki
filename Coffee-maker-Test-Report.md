@@ -16,7 +16,7 @@ This document explains the various activities performed as part of the Testing o
 
    | No. of Test Cases       | Pass           | Failed  |
    | ------------- |:-------------:| -----:|
-   | 29   | 23 | 6 |
+   | 32 | 26 | 6 |
 *you can checkout all the test at [test cases list(not finish yet, don't click!!)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)*
 
 - Requirement Traceability Matrix
@@ -28,7 +28,11 @@ This document explains the various activities performed as part of the Testing o
    | 3 | Price must be handled as an integer | 3 |
    | 4 | A recipe may be deleted from the CoffeeMaker only if it exists | 4, 5 |
    | 5 | A recipe may be edited in the CoffeeMaker if it exists | 6, 7 |
-   | 6 | when edit a recipe, a recipe name may not be changed | 8 |
+   | 6 | When edit a recipe, a recipe name may not be changed | 8 |
+   | 7 | The inventory is measured in integer units | 9-25 |
+   | 8 | Inventory may only be removed from the CoffeeMaker <br/>by purchasing a beverage | 28 |
+   | 9 | Check Inventory to display units of each item in the inventory | 26-28 |
+   
 
 ### Recommendations
 work
