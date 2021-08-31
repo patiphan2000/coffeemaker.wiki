@@ -1,4 +1,3 @@
-Welcome to the coffeemaker wiki!
 This document explains the various activities performed as part of the Testing of the *Coffee maker* application
 
 
