@@ -45,8 +45,8 @@ This document explains the various activities performed as part of the Testing o
 
 ---
 ### Exit Criteria
-- All test cases should be executed
-- All defects should be verified and closed
+- [x] All test cases should be executed
+- [ ] All defects should be verified and closed
 
 ---
 ### Conclusion
