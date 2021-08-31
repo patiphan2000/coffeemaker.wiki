@@ -11,19 +11,19 @@
 | 9 | testAddPositiveCoffee | Adding a positive amount of coffee to the inventory | pass |
 | 10 | testAddDecimalCoffee | Adding a decimal amount of coffee to the inventory | pass |
 | 11 | testAddDecimalCoffee | Adding a negative amount of coffee to the inventory | pass |
-| 12 | testAddInvalidCoffee| Adding a invalid amount of coffee to the inventory | pass |
+| 12 | testAddInvalidCoffee | Adding a invalid amount of coffee to the inventory | pass |
 | 13 | testAddPositiveMilk | Adding a positive amount of milk to the inventory | pass |
 | 14 | testAddDecimalMilk | Adding a decimal amount of milk to the inventory | pass |
 | 15 | testAddDecimalMilk | Adding a negative amount of milk to the inventory | pass |
-| 16 | testAddInvalidMilk| Adding a invalid amount of milk to the inventory | pass |
+| 16 | testAddInvalidMilk | Adding a invalid amount of milk to the inventory | pass |
 | 17 | testAddPositiveSugar | Adding a positive amount of sugar to the inventory | failed |
 | 18 | testAddDecimalSugar | Adding a decimal amount of sugar to the inventory | pass |
 | 19 | testAddDecimalSugar | Adding a negative amount of sugar to the inventory | failed |
-| 20 | testAddInvalidSugar| Adding a invalid amount of sugar to the inventory | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
-| 2 | o | o | pass |
+| 20 | testAddInvalidSugar | Adding a invalid amount of sugar to the inventory | pass |
+| 21 | testAddPositiveChocolate | Adding a positive amount of chocolate to the inventory | pass |
+| 22 | testAddDecimalChocolate | Adding a decimal amount of chocolate to the inventory | pass |
+| 23 | testAddDecimalChocolate | Adding a negative amount of chocolate to the inventory | pass |
+| 24 | testAddInvalidChocolate | Adding a invalid amount of chocolate to the inventory | pass |
 | 2 | o | o | pass |
 | 2 | o | o | pass |
 | 2 | o | o | pass |
