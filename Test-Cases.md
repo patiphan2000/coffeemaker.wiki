@@ -33,3 +33,13 @@
 | 31 | testDecimalMoney | Making a coffee with recipe and decimal amount of money | pass |
 | 32 | testNotEnoughMoney | Making a coffee with recipe not enough money | pass |
 | 33 | testOutOfInventoryCoffee | Making coffee when inventory is not enough to make | pass |
+| 34 | testRecipeNegativeChocolate | create new recipe with negative chocolate value | pass |
+| 35 | testRecipeInvalidChocolate | create new recipe with invalid chocolate value | pass |
+| 36 | testRecipeNegativeCoffee | create new recipe with negative coffee value | pass |
+| 37 | testRecipeInvalidCoffee | create new recipe with invalid coffee value | pass |
+| 38 | testRecipeNegativeMilk | create new recipe with negative milk value | pass |
+| 39 | testRecipeInvalidMilk | create new recipe with invalid milk value | pass |
+| 40 | testRecipeNegativeSugar | create new recipe with negative sugar value | pass |
+| 41 | testRecipeInvalidSugar | create new recipe with invalid sugar value | pass |
+| 42 | testRecipeNegativePrice | create new recipe with negative price value | pass |
+| 43 | testRecipeInvalidPrice | create new recipe with invalid price value | pass |
